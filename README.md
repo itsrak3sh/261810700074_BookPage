@@ -11,3 +11,4 @@ A one-page sample bookstore website for Web Development Assignment 2. It include
 - `screenshots/` — add your own Chrome screenshots required by the assignment.
 
 This is a practice project; the books and shop details are examples, and nothing is for sale.
+repo link https://github.com/itsrak3sh/261810700074_BookPage.git
